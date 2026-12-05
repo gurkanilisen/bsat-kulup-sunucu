@@ -1,0 +1,2 @@
+drwxrwxr-x 2 gurkan kulup 4096 Dec  5 13:45 /srv/kulup
+kulup:x:1001:gurkan
