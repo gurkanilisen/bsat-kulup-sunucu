@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 gurkan gurkan 439 Dec  5 14:36 kulup-2026-12-05.tar.gz
+srv/kulup/
+srv/kulup/index.html
